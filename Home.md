@@ -37,7 +37,7 @@ WALCO is a Discord bot that automates the collection and management of $SEI wall
 ##### Conclusion
 WALCO is built to offer ease and efficiency for Discord communities in managing digital wallets. By automating data collection and integration with Google Sheets, WALCO saves time and reduces errors, making it a valuable tool for community administrators.
 
-### Support and Socials
+## Support and Socials
 For further assistance or to report issues, you can contact the bot developer directly:
 
 Developer Contact: [@UncleCuban](https://x.com/unclecuban)
