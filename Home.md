@@ -1,4 +1,5 @@
 # Welcome to the WALCO wiki
+![WALCO_banner](https://github.com/UncleCuban/walco/assets/137463022/f3f5e77b-0105-49c8-83a7-01e71ecd02bf)
 
 Yes, I was super original with the name of my **Wal**-let **Co**-llector bot. I know!
 
