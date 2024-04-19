@@ -34,9 +34,10 @@ WALCO is a Discord bot that automates the collection and management of $SEI wall
 * `/wallet-collector`: Users can submit their SEI wallet address.
 * `/wallet-checker`: Users can check the wallet address they have submitted.
 * `/wallet-editor`: Users can edit their previously submitted wallet address.
-##### Conclusion
+### Conclusion
 WALCO is built to offer ease and efficiency for Discord communities in managing digital wallets. By automating data collection and integration with Google Sheets, WALCO saves time and reduces errors, making it a valuable tool for community administrators.
-
+### Does this sound like something you need?
+* Here is the **[Invite URL](https://discord.com/oauth2/authorize?client_id=1229856432846012488&permissions=8&scope=bot)**
 ## Support and Socials
 For further assistance or to report issues, you can contact the bot developer directly:
 
