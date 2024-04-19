@@ -20,7 +20,7 @@ WALCO is a Discord bot that automates the collection and management of $SEI wall
 #### Initial Setup
 1. Create a Google Sheets file:
 * Make a new Google Sheet to store the wallet addresses.
-* Share this sheet with the bot’s service account email client@walco-420518.iam.gserviceaccount.com and grant 'Editor' permissions.
+* Share this sheet with the bot’s service account email, which you can get by running the `/info` command, and grant it 'Editor' permissions.
 2. Configure the Bot:
 * Use the `/setup` command in your Discord server to link the Google Sheet with WALCO.
 * Follow the prompts to enter the Sheet's unique ID and the name of the worksheet where data should be collected.
